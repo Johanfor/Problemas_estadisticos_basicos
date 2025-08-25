@@ -7,6 +7,6 @@ function calcularPromedio(calificaciones) {
     }
     return suma / calificaciones.length;
 }   
-let calificaciones = [ 4.25, 3.80, 2.95, 4.90, 3.10,4.65, 2.75, 3.50, 4.00, 3.35];
+let calificaciones = [ 4.25, 3.80, 2.95, 4.90, 3.10,4.65, 2.75, 3.50, 4.00, 3.34];
 let promedio = calcularPromedio(calificaciones);    
 console.log("Este es el promedio de las calificaciones = " + promedio);
